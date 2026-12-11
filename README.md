@@ -79,7 +79,16 @@ Ran a `gobuster` directory scan from Kali Linux against the target IP (`192.168.
 ## 4. Detection & Alerting
 Wazuh Threat Hunting captured the traffic spike and logged HTTP 400 error events under Rule `31101`.
 
-![Wazuh Events Rule 31101](images/wazuh-events-alert.png)<img width="1344" height="756" alt="wazuh_install png" src="https://github.com/user-attachments/assets/f9676554-a202-4177-823e-7c156dec445b" />
+![Wazuh Events Rule 31101]
+
+WAZUH COMPLETE INSTALLATION
+(images/wazuh-events-alert.png)<img width="1344" height="756" alt="wazuh_install png" src="https://github.com/user-attachments/assets/f9676554-a202-4177-823e-7c156dec445b" />
+
+WAZUH MANAGER ONLINE / SERVER APIs
 <img width="1344" height="756" alt="wazuh_serverapi png" src="https://github.com/user-attachments/assets/b8f1b8c3-3f9c-4bef-85be-6bb7f09d6a5f" />
+
+DIRECTORY ENUMERATION SCAN / GOBUSTER
 <img width="1152" height="864" alt="gobuster_enumscan png" src="https://github.com/user-attachments/assets/e8d6b48a-2f1f-42e4-a9ac-69bcbb02020b" />
+
+REAL-TIME ALERT DETECTION / WAZUH EVENTS
 <img width="1344" height="756" alt="wazuhevents png" src="https://github.com/user-attachments/assets/da3e3fcb-19cb-47c9-8413-a3856c48866e" />
